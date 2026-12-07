@@ -148,17 +148,6 @@
       "locale": "zh_CN"
     }, 
     {
-      "name": "Midureader",
-      "author": "Đường đen",
-      "path": "https://vbook.trasua.workers.dev/s/SMVfAou7fZmyjrMHiGNy_A/midureader/plugin.zip",
-      "version": 7,
-      "source": "https://midureader.com",
-      "icon": "https://vbook.trasua.workers.dev/s/SMVfAou7fZmyjrMHiGNy_A/midureader/icon.png",
-      "description": "Đọc truyện trên Midu",
-      "type": "chinese_novel",
-      "locale": "zh_CN"
-    }, 
-    {
       "name": "HuaziDM (花子动漫)",
       "author": "Đường đen",
       "path": "https://vbook.trasua.workers.dev/s/SMVfAou7fZmyjrMHiGNy_A/huazidm/plugin.zip",
