@@ -632,6 +632,17 @@
       "type": "novel"
     },
     {
+      "name": "Legado Bridge",
+      "author": "Đường đen",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/legado-bridge/plugin.zip",
+      "version": 12,
+      "source": "https://legado-bridge.invalid",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/legado-bridge/icon.png",
+      "description": "Duyệt, đọc truyện chữ và manga qua dịch vụ web LAN của Legado-R, không cần thêm vào Tủ sách Legado.",
+      "locale": "zh_CN",
+      "type": "chinese_novel"
+    },
+    {
       "name": "sohu",
       "author": "Đường đen",
       "path": "https://raw.githubusercontent.com/duongden/vbook/main/VN_news/sohu/plugin.zip",
