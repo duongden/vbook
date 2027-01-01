@@ -1,2 +1,24 @@
-.DS_Store
-.DS_Store
+# Release checkout: only catalog, approved public assets and release packages.
+# Existing tracked legacy URLs stay available for older catalogs.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/plugin.json
+!/coverComicGeneral.png
+!/icon.png
+!/nocover.jpg
+!/nocover.png
+!/vbook-rule-tester-0.4.0.vsix
+!/extensions/
+/extensions/*
+!/extensions/*/
+/extensions/*/*
+!/extensions/*/*/
+/extensions/*/*/*
+!/extensions/*/*/plugin.zip
+!/extensions/*/*/icon.png
+
+# Local source, working data, and release verification.
+/extensions-src/
+/.vbook-local/

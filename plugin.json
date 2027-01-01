@@ -7,54 +7,54 @@
     {
       "name": "Truyện Zhihu Tổng Hợp",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_VN/zhihutonghop/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/zhihutonghop/plugin.zip",
       "version": 13,
       "source": "https://www.truyendexuat.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_VN/zhihutonghop/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/zhihutonghop/icon.png",
       "description": "Tổng hợp nguồn truyện Zhihu",
       "type": "novel",
       "locale": "vi_VN"
     },
-   {
+    {
       "name": "Hồng quả",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/video/hongguo/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/hongguo/plugin.zip",
       "version": 81,
       "source": "https://hongguoduanju.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/video/hongguo/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/hongguo/icon.png",
       "description": "Phim ngắn và hoạt hình Hongguo",
-     "locale": "zh-CN",
-     "type": "video"
+      "locale": "zh-CN",
+      "type": "video"
     },
-   {
+    {
       "name": "Douyin",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/video/douyin/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/douyin/plugin.zip",
       "version": 15,
       "source": "https://www.douyin.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/video/douyin/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/douyin/icon.png",
       "description": "Xem douyin. Đăng nhập trang nguồn trong trình duyệt vBook để dùng phiên Douyin.",
-     "locale": "zh-CN",
-     "type": "video"
+      "locale": "zh-CN",
+      "type": "video"
     },
-   {
+    {
       "name": "Trạm B",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/video/tramb/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/tramb/plugin.zip",
       "version": 32,
       "source": "https://www.bilibili.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/video/tramb/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/tramb/icon.png",
       "description": "Bili Trung. Cần cookie để sử dụng. Quyền xem phụ thuộc quyền truy cập của tài khoản người dùng (VIP hoặc nội dung đã mua) và giới hạn khu vực của Bilibili.",
-     "locale": "zh-CN",
-     "type": "video"
+      "locale": "zh-CN",
+      "type": "video"
     },
     {
       "name": "Machu Team",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/machuteam/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/machuteam/plugin.zip",
       "version": 2,
       "source": "https://machuteam.vn",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/machuteam/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/machuteam/icon.png",
       "description": "Nghe audio từ machuteam",
       "type": "audio",
       "locale": "vi_VN"
@@ -62,10 +62,10 @@
     {
       "name": "Zing Audio",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/zingaudio/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/zingaudio/plugin.zip",
       "version": 2,
       "source": "https://zingaudio.org",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/zingaudio/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/zingaudio/icon.png",
       "description": "Nghe truyện audio chọn lọc từ Zing Audio",
       "type": "audio",
       "locale": "vi_VN"
@@ -73,10 +73,10 @@
     {
       "name": "truyenfull",
       "author": "vBook",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/truyenfull/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/truyenfull/plugin.zip",
       "version": 22,
       "source": "https://truyenfull.live",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/truyenfull/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/truyenfull/icon.png",
       "description": "Đọc truyện trên trang Truyện full",
       "type": "novel",
       "locale": "vi_VN"
@@ -84,10 +84,10 @@
     {
       "name": "Xbanxia - repo Đường đen",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/xbanxia/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/xbanxia/plugin.zip",
       "version": 7,
       "source": "https://www.xbanxia.cc",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/xbanxia/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/xbanxia/icon.png",
       "description": "Đọc truyện trên trang Xbanxia",
       "type": "chinese_novel",
       "locale": "zh-CN"
@@ -128,21 +128,21 @@
     {
       "name": "czbooks - repo Đường đen",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/czbooks/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/czbooks/plugin.zip",
       "version": 5,
       "source": "https://czbooks.net",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/czbooks/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/czbooks/icon.png",
       "description": "Đọc truyện trên trang czbooks",
       "type": "chinese_novel",
       "locale": "zh_CN"
-    }, 
+    },
     {
       "name": "Langgee",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/langgee/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/langgee/plugin.zip",
       "version": 7,
       "source": "https://v5.langge.uk",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/langgee/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/langgee/icon.png",
       "description": "Sói xám Langee. Cần có tài khoản Sói xám; nhập token để đọc nội dung theo quyền tài khoản.",
       "type": "chinese_novel",
       "locale": "zh_CN"
@@ -150,21 +150,21 @@
     {
       "name": "Jjwxc-repo duongden💰✅",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/jjwxc/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/jjwxc/plugin.zip",
       "version": 82,
       "source": "https://www.jjwxc.net",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/jjwxc/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/jjwxc/icon.png",
       "description": "Đọc truyện trên Tấn Giang",
       "type": "chinese_novel",
       "locale": "zh_CN"
-    },  
+    },
     {
       "name": "NetEase Music",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/netease/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/netease/plugin.zip",
       "version": 2,
       "source": "https://music.163.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/netease/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/netease/icon.png",
       "description": "Nghe nhạc từ netease",
       "type": "audio",
       "locale": "zh_CN"
@@ -172,10 +172,10 @@
     {
       "name": "QQ Music",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/qqmusic/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/qqmusic/plugin.zip",
       "version": 3,
       "source": "ttps://y.qq.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/qqmusic/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/qqmusic/icon.png",
       "description": "Nghe nhạc từ qqmusic",
       "type": "audio",
       "locale": "zh_CN"
@@ -183,10 +183,10 @@
     {
       "name": "Kugou Music",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/kugou/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/kugou/plugin.zip",
       "version": 3,
       "source": "https://songsearch.kugou.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/kugou/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/kugou/icon.png",
       "description": "Nghe nhạc từ Kuguo",
       "type": "audio",
       "locale": "zh_CN"
@@ -194,10 +194,10 @@
     {
       "name": "5sing Kugou",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/audio/5singkugou/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/5singkugou/plugin.zip",
       "version": 2,
       "source": "https://5sing.kugou.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/audio/5singkugou/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/audio/5singkugou/icon.png",
       "description": "Nghe nhạc từ 5sing",
       "type": "audio",
       "locale": "zh_CN"
@@ -205,10 +205,10 @@
     {
       "name": "baikebaidu",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/baike/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/baike/plugin.zip",
       "version": 6,
       "source": "https://baike.baidu.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/baike/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/baike/icon.png",
       "description": "Đọc bài đăng baikebaidu.",
       "type": "news",
       "locale": "zh_CN"
@@ -216,10 +216,10 @@
     {
       "name": "Weibo",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/weibo/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/forum/weibo/plugin.zip",
       "version": 17,
       "source": "https://m.weibo.cn",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/weibo/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/forum/weibo/icon.png",
       "description": "Đọc bài đăng Weibo. Ưu tiên bản beta. Mở trang nguồn trước rồi quay lại app.",
       "type": "forum",
       "locale": "zh_CN"
@@ -227,10 +227,10 @@
     {
       "name": "LOFTER",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/lofter/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/lofter/plugin.zip",
       "version": 21,
       "source": "https://www.lofter.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/lofter/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/lofter/icon.png",
       "description": "Đọc bài chữ và tuyển tập LOFTER. Tìm #tên tuyển tập, @tác giả; nội dung giới hạn cần phiên có quyền đọc.",
       "type": "forum",
       "locale": "zh_CN"
@@ -238,10 +238,10 @@
     {
       "name": "sudugu",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/sudugu/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/sudugu/plugin.zip",
       "version": 11,
       "source": "https://www.suduguu.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/sudugu/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/sudugu/icon.png",
       "description": "Đọc truyện trên trang sudugu",
       "type": "chinese_novel",
       "locale": "zh_CN"
@@ -249,10 +249,10 @@
     {
       "name": "69shu - repo Đường đen",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/69shu/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/69shu/plugin.zip",
       "version": 58,
       "source": "https://69shuba.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/FixedDomain/69shu/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/69shu/icon.png",
       "description": "Đọc truyện trên trang 69shuba.com",
       "type": "chinese_novel",
       "locale": "zh_CN"
@@ -260,10 +260,10 @@
     {
       "name": "qimao - repo Đường đen",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/qimao/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/qimao/plugin.zip",
       "version": 46,
       "source": "https://www.qimao.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/qimao/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/qimao/icon.png",
       "description": "Đọc truyện trên trang qimao",
       "type": "chinese_novel",
       "locale": "zh_CN"
@@ -271,22 +271,21 @@
     {
       "name": "Tinh Linh",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_VN/tinhlinh/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/tinhlinh/plugin.zip",
       "version": 6,
       "source": "https://tinhlinh.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_VN/tinhlinh/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_VN/tinhlinh/icon.png",
       "description": "Đọc truyện trên trang https://tinhlinh.com",
       "locale": "vi_VN",
       "type": "novel"
     },
-
     {
       "name": "Novel Next",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_EN/novelnext/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_EN/novelnext/plugin.zip",
       "version": 7,
       "source": "https://www.novelnext.me",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_EN/novelnext/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_EN/novelnext/icon.png",
       "description": "Đọc truyện trên trang Novel Next",
       "locale": "en_US",
       "type": "novel"
@@ -294,10 +293,10 @@
     {
       "name": "Fan MTL",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_EN/fanmtl/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_EN/fanmtl/plugin.zip",
       "version": 3,
       "source": "https://www.fanmtl.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_EN/fanmtl/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_EN/fanmtl/icon.png",
       "description": "Đọc truyện trên trang Fan MTL",
       "locale": "en_US",
       "type": "novel"
@@ -305,10 +304,10 @@
     {
       "name": "Legado Bridge",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/legado-bridge/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/legado-bridge/plugin.zip",
       "version": 20,
       "source": "https://legado-bridge.invalid",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/Novel_Zh/legado-bridge/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/Novel_Zh/legado-bridge/icon.png",
       "description": "Duyệt, đọc truyện chữ và manga qua dịch vụ web LAN của Legado-R, không cần thêm vào Tủ sách Legado.",
       "locale": "zh_CN",
       "type": "chinese_novel"
@@ -316,10 +315,10 @@
     {
       "name": "sohu",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/VN_news/sohu/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/sohu/plugin.zip",
       "version": 7,
       "source": "https://www.sohu.com",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/VN_news/sohu/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/sohu/icon.png",
       "description": "Đọc sohu trên vBook",
       "locale": "zh_CN",
       "type": "news"
@@ -327,10 +326,10 @@
     {
       "name": "Viblo",
       "author": "Đường đen",
-      "path": "https://raw.githubusercontent.com/duongden/vbook/main/VN_news/viblo/plugin.zip",
+      "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/viblo/plugin.zip",
       "version": 8,
       "source": "https://viblo.asia",
-      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/VN_news/viblo/icon.png",
+      "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/news/viblo/icon.png",
       "description": "Đọc viblo trên vBook",
       "locale": "vi_VN",
       "type": "news"
