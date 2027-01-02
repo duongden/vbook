@@ -30,7 +30,7 @@
       "name": "Douyin",
       "author": "Đường đen",
       "path": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/douyin/plugin.zip",
-      "version": 15,
+      "version": 20,
       "source": "https://www.douyin.com",
       "icon": "https://raw.githubusercontent.com/duongden/vbook/main/extensions/video/douyin/icon.png",
       "description": "Xem douyin. Đăng nhập trang nguồn trong trình duyệt vBook để dùng phiên Douyin.",
